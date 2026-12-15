@@ -28,11 +28,11 @@ alanında saklanır; imzalar ve API anahtarları Android anahtar deposuyla şifr
 
 <h2>Google hesabı ve Google Drive</h2>
 <ul>
-<li>Drive'a yükleme isteğe bağlıdır; sen açmadıkça Google hesabına erişilmez.</li>
-<li>Bunun için yalnız <code>https://www.googleapis.com/auth/drive.file</code> izni istenir. Belgelerinin PDF kopyaları, Drive'ında
-uygulamanın oluşturduğu "EyZ Ofis" klasörüne, uygulamadaki klasör yapısıyla yüklenir; dosya açıklamasına belgenin etiketleri yazılır.
-"Hassas" ya da "buluta kapalı" işaretlediğin belgeler yüklenmez. Telefonda çöpe attığın belgenin Drive kopyası Drive'ın çöp kutusuna
-taşınır. Bu izinle uygulama yalnız kendi oluşturduğu dosyaları görür; Drive'daki başka hiçbir dosyana erişemez.</li>
+<li>Drive eşitlemesi isteğe bağlıdır; sen açmadıkça Google hesabına erişilmez.</li>
+<li>Bunun için yalnız <code>https://www.googleapis.com/auth/drive.appdata</code> izni istenir. Belgelerinin PDF kopyaları ve bilgileri
+(ad, klasör, etiketler, yıldız, tanınan yazı) Drive'ının gizli uygulama klasörüne (appDataFolder) yazılır; bu klasör Drive'da görünmez
+ve başka uygulamalar okuyamaz. Telefonda bir belgeyi silerken Drive kopyasının da silinip silinmeyeceği sorulur. Bu izinle uygulama
+yalnız kendi uygulama klasörünü görür; Drive'daki başka hiçbir dosyana erişemez.</li>
 <li>Google hesabından alınan veriler ve erişim belirteçleri geliştiriciye, reklam ağlarına ya da başka bir üçüncü tarafa aktarılmaz,
 satılmaz; reklam için ya da yapay zekâ modeli eğitmek için kullanılmaz. Drive'daki dosyalar ve erişim belirteçleri hiçbir yapay zekâ
 sağlayıcısına gönderilmez.</li>
@@ -84,12 +84,11 @@ own storage; signatures and API keys are encrypted with the Android keystore. Th
 
 <h2>Google account and Google Drive</h2>
 <ul>
-<li>Uploading to Drive is optional; the app does not access a Google account unless you turn it on.</li>
-<li>Only the <code>https://www.googleapis.com/auth/drive.file</code> scope is requested. PDF copies of your documents are uploaded to the
-"EyZ Ofis" folder that the app creates in your Drive, keeping the app's folder structure; the document's tags are written to the file
-description. Documents you mark as "sensitive" or "not in the cloud" are not uploaded. When you move a document to the trash on the
-phone, its Drive copy is moved to the Drive trash. With this scope the app can see only the files it created; it cannot access any other
-file in your Drive.</li>
+<li>Drive sync is optional; the app does not access a Google account unless you turn it on.</li>
+<li>Only the <code>https://www.googleapis.com/auth/drive.appdata</code> scope is requested. PDF copies of your documents and their details
+(name, folder, tags, star, recognized text) are written to the hidden application data folder (appDataFolder) in your Drive; it is not
+shown in Drive and other apps cannot read it. When you delete a document on the phone, the app asks whether its Drive copy should be
+deleted too. With this scope the app can see only its own application folder; it cannot access any other file in your Drive.</li>
 <li>Data obtained from your Google account and access tokens are not transferred or sold to the developer, to advertising networks or
 to any other third party, and are not used for advertising or to train AI models. Files in Drive and access tokens are never sent to any
 AI provider.</li>
