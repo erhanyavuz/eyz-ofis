@@ -18,9 +18,9 @@ açık dağıtılmaz.</p>
 
 <h2>Google hesabıyla ne yapar?</h2>
 <ul>
-<li><b>Drive'a yükleme (isteğe bağlı):</b> kullanıcı açarsa belgelerin PDF kopyaları, kullanıcının Google Drive'ında uygulamanın
-oluşturduğu "EyZ Ofis" klasörüne, uygulamadaki klasör yapısıyla yüklenir (<code>drive.file</code>). Uygulama yalnız kendi
-oluşturduğu dosyaları görür; Drive'daki başka hiçbir dosyaya erişemez.</li>
+<li><b>Drive eşitlemesi (isteğe bağlı):</b> kullanıcı açarsa belgelerin PDF kopyaları ve bilgileri, kullanıcının Google Drive'ındaki
+gizli uygulama klasörüne (appDataFolder) eşitlenir (<code>drive.appdata</code>). Uygulama yalnız kendi uygulama klasörünü görür;
+Drive'daki başka hiçbir dosyaya erişemez.</li>
 </ul>
 <p>Geliştiricinin bir sunucusu yoktur; veriler geliştiriciye gitmez. Ayrıntı: <a href="gizlilik.html">Gizlilik politikası</a>.</p>
 
@@ -29,9 +29,9 @@ oluşturduğu dosyaları görür; Drive'daki başka hiçbir dosyaya erişemez.</
 from the gallery, page correction, on-device text recognition, adding signatures and stamps, and creating and sharing PDFs. It is
 not published on an app store and is not distributed to the public.</p>
 <ul>
-<li><b>Upload to Drive (optional):</b> if the user turns it on, PDF copies of their documents are uploaded to an "EyZ Ofis" folder that
-the app creates in the user's Google Drive, keeping the app's folder structure (<code>drive.file</code>). The app can see only the files
-it created; it cannot access any other file in Drive.</li>
+<li><b>Drive sync (optional):</b> if the user turns it on, PDF copies of their documents and their details are synced to the hidden
+application data folder (appDataFolder) in the user's Google Drive (<code>drive.appdata</code>). The app can see only its own application
+folder; it cannot access any other file in Drive.</li>
 </ul>
 <p>The developer runs no server and receives no data. Details: <a href="gizlilik.html#en">Privacy policy</a>.</p>
 
